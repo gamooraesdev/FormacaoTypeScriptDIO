@@ -9,6 +9,6 @@ export class CompanyAccount extends EvilAccount {
   getLoan = (value: number): void => {
     if(this.validateStatus())
     this.balance += value
-    console.log(`You take a loan off US$${value}. Current Balance US${this.balance}`)
+    console.log(`You took out a loan of US$${value}. Current balance: US$${this.balance}`)
   }
 }

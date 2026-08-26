@@ -11,7 +11,7 @@ export abstract class EvilAccount {
 
   setName = (name: string): void => {
     this.name = name
-    console.log('Sucess!')
+    console.log("Success!")
   }
 
   getName = (): string => {
@@ -21,7 +21,7 @@ export abstract class EvilAccount {
   deposit = (value: number): void => {
     if(this.validateStatus()){
       this.balance += value
-      console.log(`Us${value} Has been deposited in your account`)
+      console.log(`US$${value} has been deposited into your account.`)
     }
   }
 
@@ -29,9 +29,9 @@ export abstract class EvilAccount {
     if(this.validateStatus()){
       if(value <= this.balance){
         this.balance -= value
-        console.log(`You withdraw US$${value}, current balance R$${this.balance}`)
+        console.log(`You withdrew US$${value}. Current balance: US$${this.balance}`)
       }
-      console.log(`Not enough balance: US$${this.balance} avaliable!`)
+      console.log(`Insufficient funds. Available balance: US$${this.balance}`)
     }
   }
 
